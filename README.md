@@ -9,8 +9,8 @@ Keep in mind that these are my solutions; thus,
 there are quite a number of things that are out 
 of syllabus that I either added as an extension 
 or simply there is genuinely no way to do similar
-things in vanila C++. (Looking at you, variable 
-length arrays.)
+things in vanila C++. (*looking at you, variable 
+length arrays*)
 
 You will see quite a bit of `template <int array_size>` 
 and `constexpr` just to make things function the way
